@@ -20,7 +20,7 @@ if [ ! -d "/var/lib/mysql/${MYSQL_DATABASE}" ]; then
 		sleep 1
 	done
 	mariadb-admin ping --socket=/run/mysqld/mysqld.sock --silent || {
-		echo "Error: MariaDB failed to satrt"
+		echo "Error: MariaDB failed to start"
 		exit 1
 	}
 

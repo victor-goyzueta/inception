@@ -1,4 +1,4 @@
-#ignore secret/ and .env
+# ignore secret/ and .env
 
-secrets/*
+secrets/
 .env
